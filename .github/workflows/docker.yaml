@@ -44,8 +44,6 @@ jobs:
 
     - name: Free up disk space complete
       run: |
-        export BUILDX_NO_DEFAULT_ATTESTATIONS=1
-        export BUILDX_NO_DEFAULT_OCI_ARTIFACT=true
         echo "Free up disk space complete"
         echo "=============================================================================="
         df -hT
@@ -59,6 +57,8 @@ jobs:
 
     - name: Build and push image Aliyun
       run: |
+        export BUILDX_NO_DEFAULT_ATTESTATIONS=1
+        export BUILDX_NO_DEFAULT_OCI_ARTIFACT=true
         docker login -u $ALIYUN_REGISTRY_USER -p $ALIYUN_REGISTRY_PASSWORD $ALIYUN_REGISTRY
         # 数据预处理,判断镜像是否重名
         declare -A duplicate_images
