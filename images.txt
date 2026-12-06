@@ -1,1 +1,1 @@
-postgis/postgis:16-master
+--platform=linux/amd64 redis:7.4
