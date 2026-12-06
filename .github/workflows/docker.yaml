@@ -44,6 +44,8 @@ jobs:
 
     - name: Free up disk space complete
       run: |
+        export BUILDX_NO_DEFAULT_ATTESTATIONS=1
+        export BUILDX_NO_DEFAULT_OCI_ARTIFACT=true
         echo "Free up disk space complete"
         echo "=============================================================================="
         df -hT
