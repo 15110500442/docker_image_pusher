@@ -1,1 +1,1 @@
---platform=linux/amd64 postgis/postgis:16-master
+--platform=linux/amd64 georchestra/geoserver:2.27.7-georchestra-00-geofence
