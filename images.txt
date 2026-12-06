@@ -1,1 +1,1 @@
-nginx
+postgis/postgis:16-master
