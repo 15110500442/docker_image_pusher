@@ -1,1 +1,1 @@
---platform=linux/amd64 georchestra/geoserver:2.27.7-georchestra-00-geofence
+--platform=linux/amd64 georchestra/geoserver:3.0.2-georchestra-00-geofence
